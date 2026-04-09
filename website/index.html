@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delta Law Group, PLLC &middot; Attorney at Law &middot; El Dorado, Arkansas</title>
+  <meta name="description" content="Delta Law Group, PLLC is a general-practice law firm in El Dorado, Arkansas, founded by attorney Trent Garner — a former Arkansas State Senator, Special Forces Green Beret, and over a decade of Arkansas legal experience. Serving south Arkansas with principled, modern, and refined legal counsel.">
+  <meta name="theme-color" content="#1f3668">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1f3668;
+      --navy-dark: #162547;
+      --gold: #a58a4e;
+      --gold-light: #c2a968;
+      --ink: #1a1a1a;
+      --paper: #faf8f3;
+      --muted: #6a6a6a;
+      --rule: rgba(165, 138, 78, 0.35);
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-weight: 400;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: 0.01em;
+      margin: 0 0 0.5em;
+    }
+    a { color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--rule); transition: color .2s, border-color .2s; }
+    a:hover { color: var(--gold); border-color: var(--gold); }
+    .container { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
+    .section { padding: 5rem 0; }
+    .eyebrow {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+      display: inline-block;
+    }
+
+    /* Header / Nav */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 248, 243, 0.96);
+      backdrop-filter: saturate(180%) blur(6px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.1rem 1.5rem;
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-size: 1.35rem;
+      color: var(--navy);
+      border: none;
+      letter-spacing: 0.01em;
+      line-height: 1;
+    }
+    .brand img.crest {
+      height: 46px;
+      width: auto;
+      display: block;
+    }
+    .brand .wordmark { display: flex; flex-direction: column; }
+    .brand .wordmark .name { font-size: 1.25rem; line-height: 1; }
+    .brand .wordmark .pllc {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.58rem;
+      letter-spacing: 0.28em;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 0.28rem;
+    }
+    @media (max-width: 540px) {
+      .brand .wordmark { display: none; }
+      .brand img.crest { height: 42px; }
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      border: none;
+      padding-bottom: 3px;
+      border-bottom: 2px solid transparent;
+    }
+    nav a:hover { color: var(--navy); border-bottom-color: var(--gold); }
+    @media (max-width: 680px) { nav ul { display: none; } }
+
+    /* Hero */
+    .hero {
+      background:
+        linear-gradient(180deg, rgba(31,54,104,0.96) 0%, rgba(22,37,71,0.98) 100%);
+      color: #f4f0e6;
+      padding: 6.5rem 1.5rem 6rem;
+      text-align: center;
+      position: relative;
+      border-bottom: 3px solid var(--gold);
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .hero .container { max-width: 820px; }
+    .hero img.hero-crest {
+      display: block;
+      margin: 0 auto 1.8rem;
+      height: 170px;
+      width: auto;
+      filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.35));
+    }
+    @media (max-width: 640px) { .hero img.hero-crest { height: 140px; } }
+    .hero h1 {
+      color: #fff;
+      font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+      line-height: 1.08;
+      margin: 0.4rem 0 1rem;
+      font-weight: 600;
+    }
+    .hero .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--gold-light);
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      margin-bottom: 2rem;
+    }
+    .hero .lede {
+      color: rgba(244, 240, 230, 0.85);
+      font-size: 1.05rem;
+      max-width: 640px;
+      margin: 0 auto 2.4rem;
+    }
+    .hero .eyebrow { color: var(--gold-light); }
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #1a1a1a;
+      padding: 0.85rem 1.8rem;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 0;
+      cursor: pointer;
+      transition: background .2s, transform .2s;
+    }
+    .btn:hover { background: var(--gold-light); transform: translateY(-1px); }
+    .btn.ghost {
+      background: transparent;
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      margin-left: 0.75rem;
+    }
+    .btn.ghost:hover { background: var(--gold); color: #1a1a1a; }
+    @media (max-width: 500px) {
+      .btn.ghost { margin-left: 0; margin-top: 0.7rem; display: block; }
+    }
+
+    /* Section headings */
+    .section h2 {
+      font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+      margin-bottom: 0.6rem;
+    }
+    .section-intro {
+      max-width: 680px;
+      margin-bottom: 3rem;
+    }
+    .section-intro p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-top: 0.4rem;
+    }
+    .rule {
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0.4rem 0 1.5rem;
+      border: none;
+    }
+
+    /* About the Firm */
+    .about {
+      background: var(--paper);
+    }
+    .about-copy { max-width: 780px; }
+    .about-copy p { margin: 0 0 1.1rem; font-size: 1.03rem; }
+
+    /* About the Attorney */
+    .attorney {
+      background: #fff;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .attorney-grid {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 3.5rem;
+      align-items: start;
+    }
+    @media (max-width: 820px) { .attorney-grid { grid-template-columns: 1fr; gap: 2.2rem; } }
+    .portrait-wrap { position: relative; }
+    .portrait-wrap::before {
+      content: '';
+      position: absolute;
+      top: 14px; left: 14px; right: -14px; bottom: -14px;
+      border: 2px solid var(--gold);
+      z-index: 0;
+    }
+    .portrait {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid var(--rule);
+      box-shadow: 0 10px 30px rgba(22, 37, 71, 0.12);
+    }
+    @media (max-width: 820px) {
+      .portrait-wrap { max-width: 360px; margin: 0 auto; }
+    }
+    .attorney-body h3 {
+      font-size: 1.8rem;
+      margin-bottom: 0.2rem;
+    }
+    .attorney-body .title-line {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0 0 1.4rem;
+      font-style: italic;
+    }
+    .attorney-body p { margin: 0 0 1rem; font-size: 1rem; }
+    .credentials {
+      margin-top: 1.8rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+    }
+    .credentials dl { margin: 0; display: grid; grid-template-columns: 1fr; gap: 0.9rem; }
+    .credentials dt {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+    .credentials dd {
+      margin: 0;
+      color: var(--ink);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* Practice Areas */
+    .practice {
+      background: #fff;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--rule);
+      border: 1px solid var(--rule);
+    }
+    @media (max-width: 820px) { .practice-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 540px) { .practice-grid { grid-template-columns: 1fr; } }
+    .practice-item {
+      background: #fff;
+      padding: 2rem 1.6rem;
+      transition: background .2s;
+    }
+    .practice-item:hover { background: var(--paper); }
+    .practice-item h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.4rem;
+      color: var(--navy);
+    }
+    .practice-item p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+      line-height: 1.55;
+    }
+    .practice-item .num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.9rem;
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+
+    /* Contact */
+    .contact { background: var(--paper); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+    }
+    @media (max-width: 780px) { .contact-grid { grid-template-columns: 1fr; gap: 2rem; } }
+    .contact-info h3 {
+      font-size: 1.4rem;
+      margin-bottom: 1.2rem;
+    }
+    .contact-info dl { margin: 0; }
+    .contact-info dt {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 1.4rem;
+    }
+    .contact-info dt:first-child { margin-top: 0; }
+    .contact-info dd { margin: 0.25rem 0 0; font-size: 1rem; }
+    .contact-info a { border: none; }
+
+    .contact-form {
+      background: #fff;
+      border: 1px solid var(--rule);
+      padding: 2rem;
+      position: relative;
+    }
+    .contact-form::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 60px; height: 3px;
+      background: var(--gold);
+    }
+    .contact-form h3 {
+      margin-top: 0;
+      font-size: 1.4rem;
+    }
+    .contact-form p.note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0 0 1.2rem;
+    }
+    .contact-form label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+      margin-top: 1rem;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      border: 1px solid #d8d0be;
+      background: var(--paper);
+      padding: 0.7rem 0.85rem;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+      border-radius: 0;
+      transition: border-color .2s;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+    .contact-form textarea { min-height: 130px; resize: vertical; }
+    .contact-form .btn { margin-top: 1.4rem; width: 100%; }
+
+    /* Footer */
+    footer.site-footer {
+      background: var(--navy-dark);
+      color: rgba(244, 240, 230, 0.8);
+      padding: 3rem 1.5rem 2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      border-top: 3px solid var(--gold);
+    }
+    footer .brand-footer {
+      font-family: 'Cormorant Garamond', serif;
+      color: #fff;
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    footer .brand-footer .pllc {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.28em;
+      color: var(--gold-light);
+      margin-left: 0.35rem;
+      font-weight: 600;
+    }
+    footer .disclaimer {
+      max-width: 680px;
+      margin: 1.2rem auto 0;
+      font-size: 0.78rem;
+      color: rgba(244, 240, 230, 0.6);
+      line-height: 1.55;
+    }
+    footer .copy {
+      margin-top: 1.2rem;
+      font-size: 0.75rem;
+      color: rgba(244, 240, 230, 0.55);
+      letter-spacing: 0.08em;
+    }
+    footer a { color: var(--gold-light); border: none; }
+    footer a:hover { color: #fff; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="#top" aria-label="Delta Law Group, PLLC — Home">
+        <img class="crest" src="assets/crest.png" alt="Delta Law Group crest">
+        <span class="wordmark">
+          <span class="name">Delta Law Group</span>
+          <span class="pllc">PLLC &middot; Attorney at Law</span>
+        </span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#about">Firm</a></li>
+          <li><a href="#attorney">Attorney</a></li>
+          <li><a href="#practice">Practice</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="container">
+      <img class="hero-crest" src="assets/crest-hero.png" alt="Delta Law Group, PLLC crest">
+      <span class="eyebrow">Attorney at Law &middot; Est. 2026</span>
+      <h1>Principled counsel.<br>Built for South Arkansas.</h1>
+      <p class="tagline">Modern practice. Classic discipline. Refined judgment.</p>
+      <p class="lede">
+        Delta Law Group, PLLC is a general-practice law firm in El Dorado, serving
+        individuals, families, and small businesses across south Arkansas with careful
+        legal counsel and steady advocacy.
+      </p>
+      <a class="btn" href="#contact">Request a Consultation</a>
+      <a class="btn ghost" href="#practice">Our Practice</a>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <span class="eyebrow">About the Firm</span>
+      <h2>A traditional Arkansas practice, refined for today.</h2>
+      <hr class="rule">
+      <div class="about-copy">
+        <p>
+          Delta Law Group, PLLC was founded on a simple principle: every client deserves
+          a lawyer who listens carefully, thinks clearly, and communicates plainly. From
+          our office in downtown El Dorado, we represent individuals, families, and
+          closely held businesses across Union County and the surrounding region.
+        </p>
+        <p>
+          We believe the practice of law is equal parts craft and service. The craft
+          demands preparation, precision, and discipline. The service demands
+          responsiveness, honesty, and respect for your time. We hold ourselves to both
+          standards on every matter we accept.
+        </p>
+        <p>
+          Whether you are drafting a will, forming a business, closing a transaction, or
+          navigating a dispute, we are here to provide calm, deliberate counsel and to
+          be the kind of attorney who returns your call.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="attorney" class="section attorney">
+    <div class="container">
+      <span class="eyebrow">About the Attorney</span>
+      <h2>Meet Trent Garner.</h2>
+      <hr class="rule">
+      <div class="attorney-grid">
+        <div class="portrait-wrap">
+          <img class="portrait" src="assets/trent.jpg" alt="Trent Garner, attorney and founder of Delta Law Group, PLLC">
+        </div>
+        <div class="attorney-body">
+          <h3>Trent Garner, Esq.</h3>
+          <p class="title-line">Founding Attorney &amp; Sole Member &middot; Former Arkansas State Senator &middot; U.S. Army Special Forces</p>
+          <p>
+            Trent Garner is a South Arkansas attorney, former state senator, and
+            decorated combat veteran. Admitted to the State Bar of Arkansas in 2014, he
+            has spent more than a decade practicing law in his home state, with a focus
+            on estate planning, criminal defense, and general civil matters.
+          </p>
+          <p>
+            From 2017 to 2022, Trent represented District 27 in the Arkansas State
+            Senate, serving more than 81,000 constituents across south Arkansas. He
+            chaired the Legislative Joint Auditing Subcommittee on Counties and
+            Municipalities, served as Vice Chair of the Senate Committee on State
+            Agencies and Governmental Affairs, and was lead sponsor on dozens of bills
+            signed into Arkansas law.
+          </p>
+          <p>
+            Trent is a Special Forces Green Beret in the United States Army, where he
+            served as a Weapons Expert on a Special Forces Operational Detachment Alpha
+            (SFODA). He completed two combat tours in Afghanistan in support of
+            Operation Enduring Freedom, planning and leading reconnaissance patrols
+            along the Pakistani border. He is a recipient of the Bronze Star Medal with
+            &ldquo;V&rdquo; Device and the Army Commendation Medal with &ldquo;V&rdquo;
+            Device, both awarded for valor in combat.
+          </p>
+          <p>
+            He earned his Juris Doctor and a concurrent Master of Arts in Political
+            Science (International Relations) from the University of Arkansas, and his
+            Bachelor of Arts in Political Science, <em>magna cum laude</em>, from the
+            University of Arkansas at Little Rock, where he completed his undergraduate
+            degree in three years.
+          </p>
+
+          <div class="credentials">
+            <dl>
+              <dt>Admissions</dt>
+              <dd>State of Arkansas, Bar No. 2014223 (admitted October 2014)</dd>
+
+              <dt>Education</dt>
+              <dd>
+                Juris Doctor, University of Arkansas School of Law (2014)<br>
+                Master of Arts, Political Science &mdash; International Relations, University of Arkansas (2014)<br>
+                Bachelor of Arts, Political Science, <em>magna cum laude</em>, University of Arkansas at Little Rock (2011)
+              </dd>
+
+              <dt>Military Service</dt>
+              <dd>
+                United States Army &middot; Special Forces (Green Beret), Weapons Sergeant, SFODA<br>
+                Two combat deployments to Afghanistan &middot; Operation Enduring Freedom
+              </dd>
+
+              <dt>Decorations</dt>
+              <dd>Bronze Star Medal with &ldquo;V&rdquo; Device &middot; Army Commendation Medal with &ldquo;V&rdquo; Device</dd>
+
+              <dt>Public Service</dt>
+              <dd>Arkansas State Senate, District 27 (2017&ndash;2022)</dd>
+
+              <dt>Practice Focus</dt>
+              <dd>Estate planning, criminal defense, business formation, real estate, and general civil matters.</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="practice" class="section practice">
+    <div class="container">
+      <span class="eyebrow">Practice Areas</span>
+      <h2>A general practice with disciplined focus.</h2>
+      <hr class="rule">
+      <div class="section-intro">
+        <p>
+          As a general-practice firm, Delta Law Group handles a broad range of civil and
+          transactional matters for individuals, families, and small businesses. When a
+          matter is outside our wheelhouse, we say so and help you find the right counsel.
+        </p>
+      </div>
+      <div class="practice-grid">
+        <div class="practice-item">
+          <span class="num">I.</span>
+          <h3>Estate Planning &amp; Probate</h3>
+          <p>Wills, trusts, powers of attorney, advance directives, and probate administration for Arkansas families.</p>
+        </div>
+        <div class="practice-item">
+          <span class="num">II.</span>
+          <h3>Business Formation &amp; Counsel</h3>
+          <p>LLC and PLLC formation, operating agreements, contracts, and ongoing legal counsel for small businesses.</p>
+        </div>
+        <div class="practice-item">
+          <span class="num">III.</span>
+          <h3>Real Estate &amp; Title</h3>
+          <p>Residential and commercial closings, title review, deeds, landlord-tenant matters, and property disputes.</p>
+        </div>
+        <div class="practice-item">
+          <span class="num">IV.</span>
+          <h3>Civil Litigation</h3>
+          <p>Contract disputes, debt collection, collection defense, and civil claims in state court.</p>
+        </div>
+        <div class="practice-item">
+          <span class="num">V.</span>
+          <h3>Family Law</h3>
+          <p>Uncontested divorce, child custody, guardianship, and adoption matters handled with discretion.</p>
+        </div>
+        <div class="practice-item">
+          <span class="num">VI.</span>
+          <h3>General Counsel</h3>
+          <p>Consultation, document review, demand letters, and matters that don&rsquo;t fit neatly into any other category.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <span class="eyebrow">Contact the Firm</span>
+      <h2>Let&rsquo;s talk about how we can help.</h2>
+      <hr class="rule">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Visit or Write</h3>
+          <dl>
+            <dt>Office</dt>
+            <dd>203 W. Main Street<br>El Dorado, Arkansas 71730</dd>
+            <dt>Telephone</dt>
+            <dd><a href="tel:+18708189219">(870) 818-9219</a></dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:trentgarner@deltalawpllc.com">trentgarner@deltalawpllc.com</a></dd>
+            <dt>Hours</dt>
+            <dd>By appointment, Monday &ndash; Friday</dd>
+          </dl>
+          <p style="margin-top: 1.8rem; font-size: 0.85rem; color: var(--muted);">
+            We serve clients throughout Union County and across South Arkansas. New client
+            inquiries are typically responded to within one business day.
+          </p>
+        </div>
+
+        <form class="contact-form" action="mailto:trentgarner@deltalawpllc.com" method="post" enctype="text/plain">
+          <h3>Request a Consultation</h3>
+          <p class="note">
+            This form is not a substitute for an attorney-client relationship. Do not
+            include confidential information. Contacting the firm does not create an
+            attorney-client relationship.
+          </p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone">
+          <label for="message">Brief description of your matter</label>
+          <textarea id="message" name="message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="brand-footer">Delta Law Group<span class="pllc">PLLC</span></div>
+      <div>203 W. Main Street &middot; El Dorado, Arkansas 71730</div>
+      <div><a href="mailto:trentgarner@deltalawpllc.com">trentgarner@deltalawpllc.com</a></div>
+      <p class="disclaimer">
+        <strong>Attorney Advertising.</strong> The information on this website is for
+        general informational purposes only and does not constitute legal advice. Use of
+        this site does not create an attorney&ndash;client relationship. Prior results do
+        not guarantee a similar outcome. Delta Law Group, PLLC is licensed to practice
+        law only in the State of Arkansas. Please consult a licensed attorney regarding
+        any specific legal question or matter. This firm is separate and distinct from
+        Patriot Disability Advocates, a non-legal VA claims advocacy business.
+      </p>
+      <p class="copy">&copy; 2026 Delta Law Group, PLLC &middot; All Rights Reserved</p>
+    </div>
+  </footer>
+
+</body>
+</html>
